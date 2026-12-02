@@ -1,0 +1,180 @@
+:root {
+  --bg-page: #fff9f9c8;
+  --bg-oatmeal: #e8e2d5;
+  --bg-card: #ffffff;
+  --navy: #1b2a4a;
+  --navy-dark: #0d1527;
+  --border-line: #b3aca1;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--navy);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.custom-navbar {
+  background-color: var(--navy);
+}
+
+.custom-navbar .navbar-brand {
+  font-weight: bold;;
+}
+
+.intro-banner {
+  background-color: var(--bg-oatmeal);
+  background-image: linear-gradient(rgba(90, 86, 77, 0.84), rgba(232, 226, 213, 0.84)), url("gym-rack.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-bottom: 2px solid var(--border-line);
+  padding: 50px 0;
+}
+
+.intro-banner h1 {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.overview-box {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-line);
+  padding: 20px;
+}
+
+.overview-box h2 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.baseline-list {
+  list-style-type: none;
+  margin-bottom: 0;
+  padding-left: 0;
+}
+
+.baseline-list li {
+  padding: 8px 0px;
+}
+
+.section-title {
+  border-bottom: 2px solid var(--border-line);
+  font-weight: bold;
+  padding-bottom: 2px;
+}
+
+.principles-grid {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.principle-box {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-line);
+  padding: 20px;
+}
+
+.principle-box h3 {
+  font-size: 1.15rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.principle-box p {
+  margin-bottom: 0;
+}
+
+.custom-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-line);
+  transition: transform 0.2s ease;
+}
+
+.custom-card:hover {
+  border-color: var(--navy-dark);
+  transform: translateY(-4px);
+}
+
+.custom-card .card-title {
+  color: var(--navy);
+  font-weight: bold;
+}
+
+.custom-btn {
+  background-color: var(--navy);
+  border: 1px solid var(--navy-dark);
+  color: #ffffff;
+  transition: background-color 0.3s ease;
+}
+
+.custom-btn:hover {
+  background-color: var(--navy-dark);
+  border-color: var(--navy-dark);
+  color: #ffffff;
+}
+
+.custom-btn-outline {
+  background-color: transparent;
+  border: 1px solid var(--navy-dark);
+  color: var(--navy);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.custom-btn-outline:hover {
+  background-color: var(--navy);
+  color: #ffffff;
+}
+
+.training-quote {
+  background-color: var(--bg-oatmeal);
+  border-left: 4px solid var(--navy);
+  font-style: italic;
+  margin: 0;
+  padding: 20px 20px 20px 45px;
+  position: relative;
+}
+
+.training-quote::before {
+  color: var(--navy);
+  content: "“";
+  font-size: 40px;
+  left: 14px;
+  line-height: 1;
+  position: absolute;
+  top: 12px;
+}
+
+.training-quote p {
+  margin: 0;
+}
+
+.site-footer {
+  background-color: var(--navy);
+  color: var(--bg-page);
+  margin-top: 40px;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .intro-banner {
+    padding: 30px 0;
+  }
+
+  .overview-box {
+    margin-top: 20px;
+  }
+
+  .principles-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Training Log - Home</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">My Training Log</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="workouts.html">Workouts</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="nutrition.html">Nutrition</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="checkin.html">Check-In</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <div class="intro-banner">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-7 col-12">
+              <h1>Weekly Workout &amp; Diet Log</h1>
+              <p class="lead">
+                My personal training split, daily nutrition targets, and weekly
+                progress check-ins in one place.
+              </p>
+              <a href="workouts.html" class="btn custom-btn me-2"
+                >View Workouts</a
+              >
+              <a href="nutrition.html" class="btn custom-btn-outline"
+                >Diet Plan</a
+              >
+            </div>
+            <div class="col-md-5 col-12">
+              <div class="overview-box">
+                <h2>Current Baseline</h2>
+                <ul class="baseline-list">
+                  <li><strong>Split:</strong> 6-day Push/Pull/Legs split</li>
+                  <li><strong>Goal:</strong> Lean bulk</li>
+                  <li>
+                    <strong>Daily nutrition target:</strong> Protein: ~160–200 g
+                    / ~3500kcal
+                  </li>
+                  <li><strong>Rest Day:</strong> Once a week</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container my-5">
+      <section class="mb-5">
+        <h2 class="section-title mb-4">Training Principles</h2>
+        <div class="principles-grid">
+          <div class="principle-box">
+            <h3>Progressive Overload</h3>
+            <p>
+              Add reps within the target range first (12-15reps), then increase
+              working weight once all sets hit the top target.
+            </p>
+          </div>
+          <div class="principle-box">
+            <h3>Protein Priority</h3>
+            <p>
+              Hit the daily protein floor across 3–4 meals before adjusting fats
+              and carbs around training.
+            </p>
+          </div>
+          <div class="principle-box">
+            <h3>Recovery First</h3>
+            <p>
+              Prioritize sleep (7-9hours), hydration, and active recovery to
+              support consistent training performance.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-5">
+        <h2 class="section-title mb-4">Log Sections</h2>
+        <div class="row">
+          <div class="col-md-4 col-12 mb-4">
+            <div class="card h-100 custom-card">
+              <div class="card-body">
+                <h3 class="card-title h5">Workouts</h3>
+                <p class="card-text">
+                  Collapsible list of my weekly training days, exercises, sets,
+                  and rep ranges.
+                </p>
+                <a href="workouts.html" class="btn custom-btn">Open Workouts</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-12 mb-4">
+            <div class="card h-100 custom-card">
+              <div class="card-body">
+                <h3 class="card-title h5">Nutrition</h3>
+                <p class="card-text">
+                  Daily calorie and macro targets along with a table of my daily
+                  meals and supplements.
+                </p>
+                <a href="nutrition.html" class="btn custom-btn"
+                  >Open Nutrition</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-12 mb-4">
+            <div class="card h-100 custom-card">
+              <div class="card-body">
+                <h3 class="card-title h5">Check-In</h3>
+                <p class="card-text">
+                  Simple form to log completed sessions, sleep, hydration, and
+                  training notes.
+                </p>
+                <a href="checkin.html" class="btn custom-btn">Open Form</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <blockquote class="training-quote">
+          <p>
+            Consistency with basic compound lifts and simple food staples beats
+            changing routines every month.
+          </p>
+        </blockquote>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <p class="footer-heading">Contact</p>
+            <address class="footer-contact">
+              Email:<a href="mailto:reeti.kovanen.student@laurea.fi"> reeti.kovanen.student@laurea.fi</a><br />
+              Location: Vantaa, Finland
+            </address>
+          </div>
+        </div>
+        <hr class="footer-divider">
+        <p class="small mb-0">&copy; 2026 My Training Log</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,9 +1,234 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nutrition Log</title>
+    <title>My Training Log | Nutrition</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">My Training Log</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="workouts.html">Workouts</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="nutrition.html"
+                  >Nutrition</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="checkin.html">Check-In</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <div class="intro-banner">
+        <div class="container">
+          <h1>Nutrition &amp; Daily Macros</h1>
+          <p class="lead mb-0">
+            Daily calorie and protein intake targets alongside a reference table
+            of simple staple foods and meal plan.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main class="container my-5">
+      <section class="mb-5">
+        <h2 class="section-title">Daily Targets (Lean Bulk)</h2>
+        <div class="principles-grid">
+          <div class="principle-box">
+            <h3>Calories: ~3,500 kcal</h3>
+            <p>
+              200-400 kcal surplus to support muscle growth while maintaining a
+              healthy body composition.
+            </p>
+          </div>
+          <div class="principle-box">
+            <h3>Protein: 160-200 g (depending on body weight)</h3>
+            <p>
+              Split the 200 g across 4 to 6 meals — roughly 30 to 65 g per meal
+            </p>
+          </div>
+          <div class="principle-box">
+            <h3>Fats &amp; Carbs</h3>
+            <p>Carbs: ~400 g/day Fats: ~100 g/day</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-5">
+        <h2 class="section-title">Staple Foods (Per 100 g)</h2>
+        <div class="table-responsive">
+          <table class="table custom-table">
+            <thead>
+              <tr>
+                <th scope="col">Food Item</th>
+                <th scope="col">Calories (kcal)</th>
+                <th scope="col">Protein (g)</th>
+                <th scope="col">Carbs (g)</th>
+                <th scope="col">Fat (g)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Chicken Breast (raw)</td>
+                <td>110</td>
+                <td>23.0</td>
+                <td>0.0</td>
+                <td>1.5</td>
+              </tr>
+              <tr>
+                <td>Ground Beef (10% fat)</td>
+                <td>176</td>
+                <td>20.0</td>
+                <td>0.0</td>
+                <td>10.0</td>
+              </tr>
+              <tr>
+                <td>Whole Eggs</td>
+                <td>143</td>
+                <td>12.6</td>
+                <td>0.7</td>
+                <td>9.5</td>
+              </tr>
+              <tr>
+                <td>Salmon Fillet</td>
+                <td>208</td>
+                <td>20.0</td>
+                <td>0.0</td>
+                <td>13.0</td>
+              </tr>
+              <tr>
+                <td>Plain Quark (Rahka)</td>
+                <td>58</td>
+                <td>9.8</td>
+                <td>3.8</td>
+                <td>0.3</td>
+              </tr>
+              <tr>
+                <td>Cottage Cheese</td>
+                <td>98</td>
+                <td>11.1</td>
+                <td>3.4</td>
+                <td>4.3</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title">
+          Meal Structure, Supplements &amp; Hydration
+        </h2>
+        <div class="row">
+          <div class="col-md-6 col-12 mb-3">
+            <div class="overview-box">
+              <h3>My Ideal Daily Meal Plan</h3>
+              <ul class="baseline-list">
+                <li>
+                  <strong>Meal 1 (Breakfast):</strong> 100 g oats (dry), 200 g
+                  maitorahka (0.2–0.3% fat), 1 medium banana (120 g), 3 large
+                  whole eggs
+                </li>
+                <li>
+                  <strong>Meal 2 (Lunch):</strong> 200 g 17% ground beef (raw),
+                  160 g white rice (dry)
+                </li>
+                <li>
+                  <strong>Meal 3 (Snack):</strong> 200 g maitorahka (0.2–0.3%
+                  fat), 1 medium banana (120 g)
+                </li>
+                <li>
+                  <strong>Meal 4 (Dinner):</strong> 200 g 17% ground beef (raw),
+                  160 g white rice (dry)
+                </li>
+                <li>
+                  <strong>Meal 5 (Pre-Bed):</strong> 200 g maitorahka (0.2–0.3%
+                  fat), 2 medium bananas (240 g), 1 large whole eggs
+                </li>
+                <p>
+                  <strong
+                    >Total: 206g protein, 445g carbs, 103g fats, 3500
+                    kcal</strong
+                  >
+                </p>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-12 mb-3">
+            <div class="overview-box">
+              <h3>Daily Habits</h3>
+              <ul class="baseline-list">
+                <li><strong>Water:</strong> 2 - 3 liters per day</li>
+                <li>
+                  <strong>Electrolytes:</strong> Extra sodium (3+g salt / day)
+                </li>
+                <li>
+                  <strong>Supplements:</strong> 15 g creatine monohydrate, 4000
+                  IU vitamin D3, 300mg magnesium, Omega-3 fatty acids, 1000mg
+                  vitamin C, Multivitamin
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="alert custom-alert mt-3" role="alert">
+          <strong>Note:</strong> Macro values are weighed raw for meat so daily
+          totals stay accurate.
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <p class="footer-heading">Contact</p>
+            <address class="footer-contact">
+              Email:
+              <a href="mailto:reeti.kovanen.student@laurea.fi"
+                >reeti.kovanen.student@laurea.fi</a
+              ><br />
+              Location: Vantaa, Finland
+            </address>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <p class="small mb-0">&copy; 2026 My Training Log</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

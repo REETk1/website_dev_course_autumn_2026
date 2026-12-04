@@ -1,1 +1,473 @@
 <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Training Log | Workouts</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">My Training Log</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="index.html"
+                  >Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="workouts.html">Workouts</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="nutrition.html">Nutrition</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="checkin.html">Check-In</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <div class="intro-banner">
+        <div class="container">
+          <h1>My Workout Split</h1>
+          <p class="lead">
+            My personal training split, movement references, and rep ranges for
+            the PPL (Push, Pull, Legs) program.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main class="container my-5">
+      <section>
+        <h2 class="section-title mb-4">Workout plan</h2>
+
+        <div class="accordion custom-accordion" id="workoutAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="headingPush">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapsePush"
+                aria-expanded="false"
+                aria-controls="collapsePush">
+
+                <strong>Push Day</strong> - Chest, Shoulders & Triceps
+              </button>
+            </h3>
+
+            <div
+              id="collapsePush"
+              class="accordion-collapse collapse"
+              role="region"
+              aria-labelledby="headingPush"
+              data-bs-parent="#workoutAccordion">
+              <div class="accordion-body">
+                <div class="row g-3">
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/push-1.jpg"
+                        class="card-img-top movement-img"
+                        alt="Push-Movement 1"
+                        loading="lazy">
+                      <div class="card-body">
+                        <h4 class="card-title h6">
+                          Incline chest press with cables.
+                        </h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 3 sets - 12-15 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/push-2.jpg"
+                        class="card-img-top movement-img"
+                        alt="Push-Movement 2"
+                        loading="lazy">
+
+                      <div class="card-body">
+                        <h4 class="card-title h6">Cable flyes</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 3 sets - 12-15 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/push-3.jpg"
+                        class="card-img-top movement-img"
+                        alt="Push-Movement 3"
+                        loading="lazy">
+                      <div class="card-body">
+                        <h4 class="card-title h6">Seated chest press</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 2 sets to failure
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/push-4.jpg"
+                        class="card-img-top movement-img"
+                        alt="Push-Movement 4"
+                        loading="lazy">
+
+                      <div class="card-body">
+                        <h4 class="card-title h6">Shoulder press</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 3 sets - 8 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/push-5.jpg"
+                        class="card-img-top movement-img"
+                        alt="Push-Movement 5"
+                        loading="lazy">
+
+                      <div class="card-body">
+                        <h4 class="card-title h6">Lateral raises</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 3 sets - 12-15 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/push-6.jpg"
+                        class="card-img-top movement-img"
+                        alt="Push-Movement 6"
+                        loading="lazy">
+                      <div class="card-body">
+                        <h4 class="card-title h6">Tricep pushdowns</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 3 sets to failure
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="headingPull">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapsePull"
+                aria-expanded="true"
+                aria-controls="collapsePull">
+                <strong>Pull Day</strong> - Back, Traps, Rear Delts & Biceps
+              </button>
+            </h3>
+
+            <div
+              id="collapsePull"
+              class="accordion-collapse collapse"
+              role="region"
+              aria-labelledby="headingPull"
+              data-bs-parent="#workoutAccordion">
+              <div class="accordion-body">
+                <div class="row g-3">
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/pull-1.jpg"
+                        class="card-img-top movement-img"
+                        alt="Pull-Movement 1"
+                        loading="lazy">
+
+                      <div class="card-body">
+                        <h4 class="card-title h6">Lat pulldown</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 3 sets - 12-15 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/pull-2.jpg"
+                        class="card-img-top movement-img"
+                        alt="Pull-Movement 2"
+                        loading="lazy">
+
+                      <div class="card-body">
+                        <h4 class="card-title h6">Seated row</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 3 sets - 12 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/pull-3.jpg"
+                        class="card-img-top movement-img"
+                        alt="Pull-Movement 3"
+                        loading="lazy">
+                      <div class="card-body">
+                        <h4 class="card-title h6">Lat Pulldown</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 3 sets - 12-15 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/pull-4.jpg"
+                        class="card-img-top movement-img"
+                        alt="Pull-Movement 4"
+                        loading="lazy">
+
+                      <div class="card-body">
+                        <h4 class="card-title h6">Shrugs</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 4 sets - 15-20 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/pull-5.jpg"
+                        class="card-img-top movement-img"
+                        alt="Pull-Movement 5"
+                        loading="lazy"
+                      />
+                      <div class="card-body">
+                        <h4 class="card-title h6">Lying face pulls</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 4 sets - 15-20 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/pull-6.jpg"
+                        class="card-img-top movement-img"
+                        alt="Pull-Movement 6"
+                        loading="lazy"
+                      />
+                      <div class="card-body">
+                        <h4 class="card-title h6">Bicep Curls</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 3 sets - 12-15 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/pull-7.jpg"
+                        class="card-img-top movement-img"
+                        alt="Pull-Movement 7"
+                        loading="lazy"
+                      />
+                      <div class="card-body">
+                        <h4 class="card-title h6">Rope Hammer Curls</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 3 sets - 12-15 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="headingLegs">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseLegs"
+                aria-expanded="true"
+                aria-controls="collapseLegs"
+              >
+                <strong>Leg Day</strong> - Quads, Hamstrings, Glutes & Calves
+              </button>
+            </h3>
+
+            <div
+              id="collapseLegs"
+              class="accordion-collapse collapse"
+              role="region"
+              aria-labelledby="headingLegs"
+              data-bs-parent="#workoutAccordion"
+            >
+              <div class="accordion-body">
+                <div class="row g-3">
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/legs-1.jpg"
+                        class="card-img-top movement-img"
+                        alt="Legs-Movement 1"
+                        loading="lazy"
+                      />
+                      <div class="card-body">
+                        <h4 class="card-title h6">Leg Press</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 4 sets - 12-15 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/legs-2.jpg"
+                        class="card-img-top movement-img"
+                        alt="Legs-Movement 2"
+                        loading="lazy"
+                      />
+                      <div class="card-body">
+                        <h4 class="card-title h6">Leg Extensions</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 3 sets - 12-15 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/legs-3.jpg"
+                        class="card-img-top movement-img"
+                        alt="Legs-Movement 3"
+                        loading="lazy"
+                      />
+                      <div class="card-body">
+                        <h4 class="card-title h6">Hamstring Curls</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 3 sets - 12-15 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/legs-4.jpg"
+                        class="card-img-top movement-img"
+                        alt="Legs-Movement 4"
+                        loading="lazy"
+                      />
+                      <div class="card-body">
+                        <h4 class="card-title h6">Romanian Deadlift</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 4 sets - 12-15 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="card h-100 custom-card">
+                      <img
+                        src="images/legs-5.jpg"
+                        class="card-img-top movement-img"
+                        alt="Legs-Movement 5"
+                        loading="lazy"
+                      />
+                      <div class="card-body">
+                        <h4 class="card-title h6">Calf Raises</h4>
+                        <p class="card-text small mb-0">
+                          <strong>Target:</strong> 4 sets - 15-20 reps
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="alert alert-secondary">
+      <strong>Tips!</strong> Always do slow and controlled movements, focus on
+      <a href="https://www.gymshark.com/blog/article/build-a-strong-mind-muscle-connection" class="alert-link">Mind-muscle connection.</a>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <p class="footer-heading">Contact</p>
+            <address class="footer-contact">
+              Email:<a href="mailto:reeti.kovanen.student@laurea.fi">
+                reeti.kovanen.student@laurea.fi</a
+              ><br />
+              Location: Vantaa, Finland
+            </address>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <p class="small mb-0">© 2026 My Training Log</p>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

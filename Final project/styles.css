@@ -25,7 +25,7 @@ body {
 
 .intro-banner {
   background-color: var(--bg-oatmeal);
-  background-image: linear-gradient(rgba(90, 86, 77, 0.84), rgba(232, 226, 213, 0.84)), url("gym-rack.jpg");
+  background-image: linear-gradient(rgba(90, 86, 77, 0.84), rgba(232, 226, 213, 0.84)), url("images/Gym-rack.jpg");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -202,3 +202,16 @@ body {
   background-color: var(--navy);
   color: #ffffff;
 }
+
+.custom-accordion .accordion-button {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-line);
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+  background-color: var(--navy);
+  color: var(--bg-page);
+}
+

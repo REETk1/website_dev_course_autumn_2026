@@ -1,3 +1,4 @@
+/* CSS Variables and body */
 :root {
   --bg-page: #fff9f9c8;
   --bg-oatmeal: #e8e2d5;
@@ -15,12 +16,15 @@ body {
   margin: 0;
 }
 
+
+
+/* Layout & shared sections */
 .custom-navbar {
   background-color: var(--navy);
 }
 
 .custom-navbar .navbar-brand {
-  font-weight: bold;;
+  font-weight: bold;
 }
 
 .intro-banner {
@@ -35,6 +39,12 @@ body {
 .intro-banner h1 {
   font-weight: bold;
   margin-bottom: 15px;
+}
+
+.section-title {
+  border-bottom: 2px solid var(--border-line);
+  font-weight: bold;
+  padding-bottom: 2px;
 }
 
 .overview-box {
@@ -57,75 +67,6 @@ body {
 
 .baseline-list li {
   padding: 8px 0px;
-}
-
-.section-title {
-  border-bottom: 2px solid var(--border-line);
-  font-weight: bold;
-  padding-bottom: 2px;
-}
-
-.principles-grid {
-  display: grid;
-  gap: 15px;
-  grid-template-columns: repeat(3, 1fr);
-}
-
-.principle-box {
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-line);
-  padding: 20px;
-}
-
-.principle-box h3 {
-  font-size: 1.15rem;
-  font-weight: bold;
-  margin-bottom: 8px;
-}
-
-.principle-box p {
-  margin-bottom: 0;
-}
-
-.custom-card {
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-line);
-  transition: transform 0.2s ease;
-}
-
-.custom-card:hover {
-  border-color: var(--navy-dark);
-  transform: translateY(-4px);
-}
-
-.custom-card .card-title {
-  color: var(--navy);
-  font-weight: bold;
-}
-
-.custom-btn {
-  background-color: var(--navy);
-  border: 1px solid var(--navy-dark);
-  color: #ffffff;
-  transition: background-color 0.3s ease;
-}
-
-.custom-btn:hover {
-  background-color: var(--navy-dark);
-  border-color: var(--navy-dark);
-  color: #ffffff;
-}
-
-.custom-btn-outline {
-  background-color: transparent;
-  border: 1px solid var(--navy-dark);
-  color: var(--navy);
-  transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-.custom-btn-outline:hover {
-  background-color: var(--navy);
-  color: #ffffff;
 }
 
 .training-quote {
@@ -163,18 +104,29 @@ body {
   margin: 0;
 }
 
-@media (max-width: 600px) {
-  .intro-banner {
-    padding: 30px 0;
-  }
 
-  .overview-box {
-    margin-top: 20px;
-  }
 
-  .principles-grid {
-    grid-template-columns: 1fr;
-  }
+/* Nutrition & content blocks */
+.principles-grid {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.principle-box {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-line);
+  padding: 20px;
+}
+
+.principle-box h3 {
+  font-size: 1.15rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.principle-box p {
+  margin-bottom: 0;
 }
 
 .custom-alert {
@@ -184,7 +136,6 @@ body {
   margin-bottom: 20px;
   padding: 15px;
   transition: background-color 0.3s ease, color 0.3s ease, border-color 0.2s ease;
-  
 }
 
 .custom-alert:hover {
@@ -202,6 +153,9 @@ body {
   color: #ffffff;
 }
 
+
+
+/* Workouts & cards */
 .custom-accordion .accordion-button {
   background-color: var(--bg-card);
   border: 0.5px solid var(--navy);
@@ -224,12 +178,56 @@ body {
   box-shadow: none;
 }
 
+.custom-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-line);
+  transition: transform 0.2s ease;
+}
+
+.custom-card:hover {
+  border-color: var(--navy-dark);
+  transform: translateY(-4px);
+}
+
+.custom-card .card-title {
+  color: var(--navy);
+  font-weight: bold;
+}
+
 .movement-img {
   aspect-ratio: 3 / 3;
   border-bottom: 1px solid var(--border-line);
   height: 190px;
   object-fit: cover;
   width: 100%;
+}
+
+
+
+/* Buttons */
+.custom-btn {
+  background-color: var(--navy);
+  border: 1px solid var(--navy-dark);
+  color: #ffffff;
+  transition: background-color 0.3s ease;
+}
+
+.custom-btn:hover {
+  background-color: var(--navy-dark);
+  border-color: var(--navy-dark);
+  color: #ffffff;
+}
+
+.custom-btn-outline {
+  background-color: transparent;
+  border: 1px solid var(--navy-dark);
+  color: var(--navy);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.custom-btn-outline:hover {
+  background-color: var(--navy);
+  color: #ffffff;
 }
 
 .custom-submit-btn {
@@ -255,4 +253,21 @@ body {
 .custom-submit-btn-outline:hover {
   background-color: var(--navy);
   color: #ffffff;
+}
+
+
+
+/* @media queries */
+@media (max-width: 600px) {
+  .intro-banner {
+    padding: 30px 0;
+  }
+
+  .overview-box {
+    margin-top: 20px;
+  }
+
+  .principles-grid {
+    grid-template-columns: 1fr;
+  }
 }

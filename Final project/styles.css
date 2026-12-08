@@ -193,7 +193,6 @@ body {
 }
 
 .movement-img {
-  aspect-ratio: 3 / 3;
   border-bottom: 1px solid var(--border-line);
   height: 190px;
   object-fit: cover;
@@ -224,31 +223,6 @@ body {
 }
 
 .custom-btn-outline:hover {
-  background-color: var(--navy);
-  color: #ffffff;
-}
-
-.custom-submit-btn {
-  background-color: var(--navy);
-  border: 1px solid var(--navy-dark);
-  color: #ffffff;
-  transition: background-color 0.3s ease;
-}
-
-.custom-submit-btn:hover {
-  background-color: var(--navy-dark);
-  border-color: var(--navy-dark);
-  color: #ffffff;
-}
-
-.custom-submit-btn-outline {
-  background-color: transparent;
-  border: 1px solid var(--navy-dark);
-  color: var(--navy);
-  transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-.custom-submit-btn-outline:hover {
   background-color: var(--navy);
   color: #ffffff;
 }

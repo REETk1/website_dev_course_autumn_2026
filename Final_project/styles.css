@@ -67,6 +67,19 @@ body {
   padding: 8px 0px;
 }
 
+.site-footer {
+  background-color: var(--navy);
+  color: var(--bg-page);
+  margin-top: 40px;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+
 .training-quote {
   background-color: var(--bg-oatmeal);
   border-left: 4px solid var(--navy);
@@ -90,17 +103,7 @@ body {
   margin: 0;
 }
 
-.site-footer {
-  background-color: var(--navy);
-  color: var(--bg-page);
-  margin-top: 40px;
-  padding: 20px 0;
-  text-align: center;
-}
 
-.site-footer p {
-  margin: 0;
-}
 
 
 
